@@ -1,0 +1,70 @@
+============================================================
+ZIPTTO NIGHT OWL - BUSINESS ANALYSIS
+============================================================
+
+REFUND MATCHING CHECK
+Total refund rows: 10005
+Matched refunds: 10005
+Unmatched refunds: 0
+Refunds linked to original orders since launch: 5677
+
+============================================================
+FINAL BUSINESS ANSWERS
+============================================================
+
+Q1. TOTAL DELIVERED ORDERS - ALL 16 WEEKS
+316981
+
+Q2. NET GMV BY CITY SINCE LAUNCH
+city
+Bengaluru    32123771.74
+Mumbai       29164027.49
+Gurugram     17017372.66
+Hyderabad    16815852.52
+Name: gmv, dtype: float64
+
+Q3. NIGHT ORDER SHARE
+16.89 %
+
+Q4. AVERAGE ORDER VALUE
+Night: Rs. 475.08
+Day: Rs. 575.3
+
+Q5. ON-TIME DELIVERY
+Night: 80.31 %
+Day: 66.58 %
+
+Q6. CONTRIBUTION MARGIN PER ORDER
+Night: Rs. -24.36
+Day: Rs. 94.88
+
+Q7. CITY WITH WORST NIGHT MARGIN PER ORDER
+Hyderabad
+city
+Bengaluru    -4.69
+Gurugram    -53.49
+Hyderabad   -54.67
+Mumbai      -12.34
+Name: margin_per_order, dtype: float64
+
+Q8. NIGHT REPEAT RATE
+85.72 %
+
+Q9. REFUND RATE
+Night: 2.72 %
+Day: 1.81 %
+
+Q10. DUPLICATE ORDER ROWS REMOVED
+3702
+
+Q11. RAW UTC TIMESTAMP ROWS
+102224
+
+Q12. NIGHT EXPERIMENT
+Free delivery orders per assigned user: 0.7467
+Control orders per assigned user: 0.6501
+Percentage lift: 14.85 %
+
+============================================================
+ANALYSIS COMPLETED
+============================================================
